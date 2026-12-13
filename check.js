@@ -19,6 +19,7 @@ const WATCH = {
   arc_200_plus_hours: 'ARC 200h+',
   arc_inactive_15d_100_200_hours: 'ARC inativa 15d 100-200h',
   arc_inactive_15d_200_plus_hours: 'ARC inativa 15d 200h+',
+arc_0_99_hours: 'TESTE ARC 0-99h',
 };
 
 const PAGINA = 'https://collapse.pro/nfa';
